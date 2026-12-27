@@ -1,5 +1,5 @@
 Choroi Privacy Policy
-Last updated: 26 December 2026
+Last updated: 27 December 2026
 
 Choroi is a language-learning app for Android and iPhone, made by Supah Software. This policy explains what Choroi collects, why, who helps us handle it, and how to delete it. We don't sell your personal information.
 
@@ -21,7 +21,7 @@ Choroi uses Google Analytics for Firebase and Firebase Crashlytics to learn how 
 
 **Ads**
 
-The iPhone app has no ads. On Android, Choroi shows ads in two cases: if you choose Freemium, which unlocks Premium in exchange for ads, or if you carry on without an account after Choroi has offered you one. Then Google AdMob shows the ads and may collect your device's advertising ID, approximate location from your IP address, device information and how you interact with ads. It uses these to show, measure and personalise ads and to prevent fraud. In the EEA, the UK and Switzerland, Google's consent form asks you first, and if you say no you'll only see non-personalised ads. You can reset or delete your advertising ID in your device's settings at any time. In every other case, the ads SDK never starts. See [how Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites).
+Choroi shows ads in two cases: if you choose Freemium, which unlocks Premium in exchange for ads, or if you carry on without an account after Choroi has offered you one. Then Google AdMob shows the ads and may collect approximate location from your IP address, device information and identifiers, and how you interact with ads. It uses these to show and measure ads and to prevent fraud. On Android, it may also use your device's advertising ID and personalise ads. On iPhone, Choroi never asks to track you, so your advertising ID isn't used and ads aren't personalised. In the EEA, the UK and Switzerland, Google's consent form asks you first, and if you say no you'll only see non-personalised ads. On Android, you can reset or delete your advertising ID in your device's settings at any time. In every other case, the ads SDK never starts. See [how Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 **Purchases**
 
